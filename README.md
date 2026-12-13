@@ -1,65 +1,76 @@
-# shawnbaek-WPTheme
-React based Wordpress Theme Starter
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/readme-design/cover-dark.png">
+  <img src="docs/readme-design/cover.png" width="936" alt="WordPress Theme">
+</picture>
 
-# Live Demo
-[shawnbaek.com](https://shawnbaek.com)
+**A WordPress theme starter for React developers.**
 
-![shawnbaek](./images/shawnbaek.gif)
+I wanted to build a WordPress theme with React and spend more time on typography. I put the pieces together in `shawnbaek-WPTheme`.
 
-Save your time. This project is aiming for development Wordpress theme who are not familiar with PHP languages. I set up most popular front-end libraries like a Bootstrap, Lodash, Webpack, React, SASS and More!
+<p><a href="#theme-demo">Theme demo</a> · <a href="#focus-on-design-typography-vertical-rhythm">Typography</a> · <a href="#local-setup">Local setup</a> · <a href="#build">Build</a></p>
 
+## Before you build
 
-## Focus on Design: Typography Vertical Rhythm 
-![shawnbaek](./images/typography.png)
+This project uses React Router 4, Bootstrap 4 beta and `node-sass` 4. Check [package.json](package.json) before choosing a Node version. I’d start with a local WordPress installation.
 
-I set up vertical rhythm using gridlover's rule using SASS.
+## Local setup
 
-https://www.gridlover.net/
+1. [Install WordPress locally](https://developer.wordpress.org/advanced-administration/before-install/howto-install/). My original setup used [MAMP](https://www.mamp.info/en/).
+2. In `wp-content/themes`, run `git clone https://github.com/ShawnBaek/shawnbaek-WPTheme.git`. Activate the theme in **Appearance → Themes**.
+3. From the theme directory, install the dependencies and start the watcher.
 
+```sh
+npm install
+npm run watch
+```
 
+Open the local site, change a Sass rule and refresh the page to see the change.
+
+## Theme demo
+
+[Shawn Baek’s blog](https://shawnbaek.com) · Original theme recording
+
+![The original WordPress theme in use](./images/shawnbaek.gif)
+
+## Focus on Design: Typography Vertical Rhythm
+
+I used [Gridlover](https://www.gridlover.net/) to set the type scale and line spacing in Sass. The grid below shows how the headings and paragraphs line up.
+
+![Heading and paragraph baselines on the type grid](./images/typography.png)
 
 ## Libraries
 
-* webpack 
+* webpack
 * react.js
 * react router v4
 * react router dom
 * bootstrap v4 beta2
-* Advanced Custom Field
 * wordpress rest api
-* advanced custom field (Wordpress Plugin)
+* advanced custom field (WordPress Plugin)
 
-### Wordpress Setup
+### WordPress Setup
 
-* [Wordpress Official Install Guide](https://codex.wordpress.org/Installing_WordPress_Locally_on_Your_Mac_With_MAMP)
-* [Wordpress Theme Development Guide](https://codex.wordpress.org/Theme_Development)
-* [Wordpress REST API](https://developer.wordpress.org/rest-api/)
+* [WordPress Official Install Guide](https://codex.wordpress.org/Installing_WordPress_Locally_on_Your_Mac_With_MAMP)
+* [WordPress Theme Development Guide](https://codex.wordpress.org/Theme_Development)
+* [WordPress REST API](https://developer.wordpress.org/rest-api/)
 * [Advanced Custom Fields](https://www.advancedcustomfields.com/)
 * [Advanced Custom Fields to REST API](https://wordpress.org/plugins/acf-to-rest-api/)
 * [Faker Press](https://wordpress.org/plugins/fakerpress/)
 
-
-### Development Settings
-
 ## Build
-```javascript
+
+Build the development bundle once.
+
+```sh
 npm run build
 ```
 
-## Product Build
-```javascript
+## Production build
+
+This builds the production bundle.
+
+```sh
 npm run production
-```
-
-## Test
-* Install Wordpress locally using [MAMP](https://www.mamp.info/en/), [Wordpress Official Install Guide](https://codex.wordpress.org/Installing_WordPress_Locally_on_Your_Mac_With_MAMP)
-
-* clone this repository at wordpress -> wp-content -> themes -> shawnbaek-WPTheme
-
-* set theme and activate
-
-```javascript
-npm run watch
 ```
 
 ## TODO
@@ -69,7 +80,7 @@ npm run watch
 * SEO
 
 ## Server Side Rendering?
-No. I'm going to find a better way to improve SEO without SSR. The Wordpress is not supporting both node.js and express.js. 
+The starter renders on the client. I plan to improve SEO without adding server-side rendering.
 
 ## Any Questions?
 * email me at shawn@shawnbaek.com
@@ -79,6 +90,3 @@ No. I'm going to find a better way to improve SEO without SSR. The Wordpress is 
 * [Foxhound Wordpress Theme](https://github.com/ryelle/Foxhound)
 * [Stephen Grider](https://github.com/StephenGrider)
 * [WReact Wordpress Starter](https://github.com/itzikbenh/WReact)
-
-
-
